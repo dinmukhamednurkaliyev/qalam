@@ -1,5 +1,13 @@
-# Vue 3 + TypeScript + Vite
+<p align="center">
+  <img src="./assets/brand/qalam-banner.png" alt="Itransition" width="100%" />
+</p>
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+# Qalam
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+Qalam is a modern writing application designed to make everyday writing simple, personal, and distraction-free.
+
+Whether you're capturing a quick idea, taking notes, or working on a long document, Qalam aims to provide a comfortable space to focus on what matters — your words.
+
+Built around simplicity, personalization, and privacy, Qalam puts you in control of your writing experience and your content.
+
+**Write your way.**
