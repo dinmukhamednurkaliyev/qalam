@@ -1,0 +1,40 @@
+# =============================================================================
+# Dependency update configuration
+# =============================================================================
+
+version: 2
+
+updates:
+  # ===========================================================================
+  # Application and development dependencies
+  # ===========================================================================
+
+  - package-ecosystem: bun
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      compatible-dependency-updates:
+        patterns:
+          - '*'
+        update-types:
+          - minor
+          - patch
+
+  # ===========================================================================
+  # GitHub Actions dependencies
+  # ===========================================================================
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      compatible-action-updates:
+        patterns:
+          - '*'
+        update-types:
+          - minor
+          - patch
