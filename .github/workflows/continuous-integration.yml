@@ -49,4 +49,11 @@ jobs:
         run: mise run dependencies:verify
 
       - name: Validate project
+        id: project-validation
         run: mise run verify
+
+      - name: Show formatting differences
+        if: ${{ failure() && steps.project-validation.outcome == 'failure' }}
+        run: |
+          mise run format:apply
+          git diff --
