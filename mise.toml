@@ -15,6 +15,27 @@ node = "26.15.0"
 description = "Install project dependencies"
 run = "bun install"
 
+[tasks."dependencies:verify"]
+description = "Install dependencies without modifying the lockfile"
+run = "bun install --frozen-lockfile"
+
+[tasks."dependencies:outdated"]
+description = "List outdated dependencies"
+run = "bun outdated"
+
+
+# =============================================================================
+# Code formatting
+# =============================================================================
+
+[tasks."format:check"]
+description = "Check code formatting"
+run = "bunx --no-install oxfmt --check ."
+
+[tasks."format:apply"]
+description = "Apply code formatting"
+run = "bunx --no-install oxfmt ."
+
 
 # =============================================================================
 # Static analysis
@@ -23,3 +44,56 @@ run = "bun install"
 [tasks."analysis:types"]
 description = "Check Vue and TypeScript types"
 run = "bunx --no-install vue-tsc --build"
+
+[tasks."lint:check"]
+description = "Check source code quality"
+run = [
+    "bunx --no-install oxlint --deny-warnings .",
+    "bunx --no-install eslint . --max-warnings 0",
+]
+
+[tasks."lint:fix"]
+description = "Apply lint fixes"
+run = [
+    "bunx --no-install oxlint --fix .",
+    "bunx --no-install eslint . --fix",
+]
+
+
+# =============================================================================
+# Web development
+# =============================================================================
+
+[tasks."development:start"]
+description = "Start the development server"
+run = "bunx --no-install vite"
+
+[tasks."build:production"]
+description = "Build the production application"
+run = "bunx --no-install vite build"
+
+[tasks."preview:production"]
+description = "Preview the production application"
+run = "bunx --no-install vite preview"
+
+
+# =============================================================================
+# Security auditing
+# =============================================================================
+
+[tasks."security:audit"]
+description = "Audit project dependencies"
+run = "bun audit"
+
+
+# =============================================================================
+# Workflow automation
+# =============================================================================
+
+[tasks.fix]
+description = "Apply lint fixes and code formatting"
+run = [{ task = "lint:fix" }, { task = "format:apply" }]
+
+[tasks.verify]
+description = "Run complete project validation"
+depends = ["format:check", "analysis:types", "lint:check", "build:production"]

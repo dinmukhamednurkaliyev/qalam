@@ -2,7 +2,6 @@
   // ==========================================================================
   // Editor behavior
   // ==========================================================================
-
   "editor.detectIndentation": false,
   "editor.insertSpaces": true,
   "editor.tabSize": 2,
@@ -11,20 +10,21 @@
   // ==========================================================================
   // Code formatting
   // ==========================================================================
-
   "editor.defaultFormatter": "oxc.oxc-vscode",
   "editor.formatOnSave": true,
   "editor.formatOnSaveMode": "file",
 
   // ==========================================================================
-  // Static analysis
+  // Code actions
   // ==========================================================================
-
   "editor.codeActionsOnSave": {
     "source.fixAll.oxc": "explicit",
     "source.fixAll.eslint": "explicit"
   },
 
+  // ==========================================================================
+  // Oxc
+  // ==========================================================================
   "oxc.enable.oxlint": true,
   "oxc.enable.oxfmt": true,
   "oxc.requireConfig": true,
@@ -32,6 +32,9 @@
   "oxc.fixKind": "safe_fix",
   "oxc.useExecPath": true,
 
+  // ==========================================================================
+  // ESLint
+  // ==========================================================================
   "eslint.validate": ["javascript", "typescript", "vue"],
   "eslint.format.enable": false
 }
