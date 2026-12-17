@@ -5,8 +5,5 @@
     "Vue.volar",
     "dbaeumer.vscode-eslint"
   ],
-  "unwantedRecommendations": [
-    "octref.vetur",
-    "esbenp.prettier-vscode"
-  ]
+  "unwantedRecommendations": ["octref.vetur", "esbenp.prettier-vscode"]
 }
