@@ -11,3 +11,9 @@ Whether you're capturing a quick idea, taking notes, or working on a long docume
 Built around simplicity, personalization, and privacy, Qalam puts you in control of your writing experience and your content.
 
 **Write your way.**
+
+## License
+
+Copyright © 2026 Dinmukhamed Nurkaliyev.
+
+All rights reserved. See [LICENSE](LICENSE) for details.
