@@ -2,7 +2,7 @@
   <img src="./assets/brand/qalam-banner.png" alt="Itransition" width="100%" />
 </p>
 
-# Qalam
+## Qalam
 
 Qalam is a modern writing application designed to make everyday writing simple, personal, and distraction-free.
 
